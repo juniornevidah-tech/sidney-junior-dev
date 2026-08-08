@@ -1,0 +1,43 @@
+
+.sobre {
+    min-height: 100vh;
+    max-width: 600px;
+    padding: 80px 24px;
+    text-align: center;
+}
+
+.sobre h2 {
+    color: #F4F4F6;
+    font-size: 2rem;
+    font-family: 'Space Grotesk', sans-serif
+}
+
+.sobre p {
+    color: #F4F4F6;
+    max-width: 700px;
+    margin: 16px auto;
+    font-family: 'Inter', sans-serif;
+}
+
+.sobre h3 {
+    color: #A7FED6;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.2rem;
+    margin-top: 40px;
+}
+
+.sobre ul {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    list-style: none;
+    padding: 0;
+}
+
+.sobre li {
+    background: #2E4A40;
+    color: #A7FED6;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-family: 'Inter', sans-serif;
+}

@@ -1,0 +1,8 @@
+
+* {
+    box-sizing: border-box;
+}
+body {
+background: linear-gradient(to left, #100F11, #121614);
+margin: 0;
+}

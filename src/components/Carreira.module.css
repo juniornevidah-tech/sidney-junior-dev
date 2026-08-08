@@ -1,0 +1,38 @@
+
+.carreira {
+    padding: 80px 24px;
+    text-align: center;
+}
+
+.carreira h2 {
+    color: #F4F4F6;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 2rem;
+}
+
+.carreira p {
+    color: #8C8F92;
+    font-family: 'Inter', sans-serif;
+    max-width: 600px;
+    margin: 16px auto 40px;
+}
+
+.carreira ol {
+    list-style: none;
+    padding: 0;
+    max-width: 700px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.carreira li {
+    background: #2E4A40;
+    color: #F4F4F6;
+    font-family: 'Inter', sans-serif;
+    padding: 24px;
+    border-radius: 12px;
+    text-align: left;
+    border-left: 4px solid #A7FED6;
+}

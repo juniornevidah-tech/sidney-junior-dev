@@ -1,0 +1,32 @@
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to left, #100F11, #121614);
+    text-align: center;
+    padding: 0px;
+}
+
+.hero h2 {
+    color: #F4F4F6;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 2.5em;
+}
+
+.hero p {
+    color: #8C8F92;
+    font-family: 'Inter', sans-serif;
+    max-width: 600px;
+}
+
+.hero a {
+    background: #A7FED6;
+    color: #100F11;
+    padding: 12px 32px;
+    display: inline-block;
+    text-decoration: none;
+    border-radius: 8px;
+}

@@ -1,0 +1,78 @@
+
+
+.contato {
+    padding: 80px 24px;
+    text-align: center;
+}
+
+.contato h2 {
+    color: #F4F4F6;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 2rem;
+}
+
+.contato p {
+    color: #8C8F92;
+    font-family: 'Inter', sans-serif;
+    max-width: 600px;
+    margin: 16px auto 40px;
+}
+
+.contato form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.contato label {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    color: #F4F4F6;
+    font-family: 'Inter', sans-serif
+}
+
+.contato input {
+    background: #1A1D1B;
+    border: 1px solid #2E4A40;
+    border-radius: 8px;
+    padding: 12px;
+    color: #F4F4F6;
+    font-family: 'Inter', sans-serif;
+}
+
+.contato textarea {
+    background: #1A1D1B;
+    border: 1px solid #2E4A40;
+    border-radius: 8px;
+    padding: 12px;
+    color: #F4F4F6;
+    font-family: 'Inter', sans-serif; 
+}
+
+.contato button {
+    background: #A7FED6;
+    color: #100F11;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.contato ul {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    list-style: none;
+    padding: 0;
+    margin-top: 32px;
+}
+
+.contato ul a {
+    color: #A7FED6;
+    font-family: 'Inter', sans-serif;
+    text-decoration: none;
+}

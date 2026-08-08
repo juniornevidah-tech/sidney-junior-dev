@@ -1,0 +1,49 @@
+
+
+.servicos {
+    padding: 80px 24px;
+    text-align: center;
+}
+
+.servicos h2 {
+    color: #F4F4F6;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 2rem;
+}
+
+.grid {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 32px;
+    margin-top: 40px;
+}
+
+.servicos li {
+    background-color: #1A1D1B;
+    border-radius: 24px;
+    padding: 24px;
+    text-align: left;
+}
+
+.servicos h3 {
+    color: #F4F4F6;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.3rem;
+}
+
+.servicos p {
+    color: #8C8F92;
+    font-family: 'Inter', sans-serif;
+    margin: 8px 0 16px;
+}
+
+.servicos a {
+    background: #A7FED6;
+    color: #100F11;
+    padding: 12px 32px;
+    text-decoration: none;
+    display: inline-block;
+    border-radius: 12px;
+}
