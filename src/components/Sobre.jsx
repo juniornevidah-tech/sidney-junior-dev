@@ -14,8 +14,6 @@ function Sobre(){
                 <li>JS</li>
                 <li>HTML5</li>
                 <li>CSS3</li>
-                <li>Git</li>
-                <li>GitHub</li>
             </ul>
         </motion.section>
     )
